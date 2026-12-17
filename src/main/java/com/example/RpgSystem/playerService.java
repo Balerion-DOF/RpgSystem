@@ -10,9 +10,9 @@ private final playerRepository playerRepository;
         this.playerRepository = playerRepository;
     }
 
-//    public player addplayer(Long id,String username,String email){
-//    if(username.equals(playerRepository.findByPlayerId(id))){
-//        return ;
-//    }
-//}
+    public player addplayer(Long id,String username,String email){
+    if(username.equals(playerRepository.findByPlayerId(id))){
+        return ;
+    }
+}
 }
